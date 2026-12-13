@@ -2,9 +2,15 @@
 
 Sistema de estudos de **Nutrição Animal / Digestibilidade Aparente**, criado a partir do exercício de digestibilidade da UniAnchieta (Prof. Dr. Ronaldo Gomes Gargano).
 
+## Online
+
+**https://helderamonguss.github.io/nutri-digestibilidade/**
+
+Resumo para impressão: **https://helderamonguss.github.io/nutri-digestibilidade/resumo.html**
+
 ## Como abrir
 
-1. Abra o arquivo `index.html` no Edge, Chrome ou Firefox.
+1. Abra o arquivo `index.html` no Edge, Chrome ou Firefox — ou use a versão online acima.
 2. Navegue pelo índice da esquerda (ou pela barra horizontal, no celular).
 3. O progresso, as anotações, os flashcards e o simulado ficam salvos no `localStorage` do navegador. Não precisa de login nem de servidor.
 4. Para imprimir ou salvar o resumo em PDF, abra `resumo.html` e clique em **Imprimir / salvar PDF**. O layout foi ajustado para 2 páginas A4.
